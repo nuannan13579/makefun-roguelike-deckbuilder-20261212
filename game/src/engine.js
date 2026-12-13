@@ -182,6 +182,7 @@ export function startCombat(run, kind) {
   if (hasRelic(run, 'war-drum')) combat.str += 1;
   if (hasRelic(run, 'feather-cloak')) combat.dex += 1;
   if (hasRelic(run, 'ember-charm')) for (const e of combat.enemies) e.ember += 3;
+  if (hasRelic(run, 'mothwing-cloak')) for (const e of combat.enemies) e.weak += 1;
   drawCards(run, 5 + (hasRelic(run, 'swift-boots') ? 1 : 0));
   log(combat, kind === 'boss' ? 'The Keeper turns. The Ninth Lantern flares.' : 'Enemies approach through the ash.');
   return combat;
@@ -322,6 +323,7 @@ function applyFx(run, fx, upgraded, target) {
     case 'weakAll': for (const e of livingEnemies(run)) { e.weak += amt; floatEvent(c, `enemy-${e.uid}`, `+${amt} Weak`, 'debuff'); } break;
     case 'exposed': target.exposed += amt; floatEvent(c, `enemy-${target.uid}`, `+${amt} Exposed`, 'debuff'); break;
     case 'discardDraw': { const n = c.hand.length; c.discard.push(...c.hand); c.hand = []; drawCards(run, Math.min(amt, Math.max(n, amt))); break; }
+    case 'drawIfEmber': if (target && target.ember > 0) drawCards(run, amt); break;
     case 'goldOnKill': c.goldOnKill = amt; break;
     case 'power': c.powers[fx[1]] = (c.powers[fx[1]] || 0) + (amt || 1); floatEvent(c, 'player', 'Power!', 'buff'); break;
     default: break;

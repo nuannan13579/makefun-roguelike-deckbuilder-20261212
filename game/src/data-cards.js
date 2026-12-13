@@ -92,6 +92,10 @@ export const CARD_DEFS = [
     text: 'Gain {0} Strength and {1} Regen.', fx: [['str', 2, 3], ['regen', 2, 3]] },
   { id: 'adrenaline', name: 'Adrenaline', cost: 0, type: 'skill', rarity: 'rare', target: 'self', glyph: '➳', hue: 80, exhaust: true,
     text: 'Gain {0} Energy. Draw {1} cards. Exhaust.', fx: [['energy', 2, 2], ['draw', 2, 3]] },
+  { id: 'glass-dagger', name: 'Glass Dagger', cost: 1, type: 'attack', rarity: 'uncommon', target: 'enemy', glyph: '†', hue: 185,
+    text: 'Deal {0} damage. If the target has Ember, draw {1} card.', fx: [['dmg', 7, 10], ['drawIfEmber', 1, 2]] },
+  { id: 'lantern-oil', name: 'Lantern Oil', cost: 1, type: 'skill', rarity: 'common', target: 'self', glyph: '⚗', hue: 32,
+    text: 'Gain {0} Block. Apply {1} Ember to ALL enemies.', fx: [['block', 4, 6], ['emberAll', 2, 3]] },
   { id: 'doomsday-bell', name: 'Doomsday Bell', cost: 3, type: 'attack', rarity: 'rare', target: 'enemy', glyph: '♬', hue: 265,
     text: 'Deal {0} damage. Apply {1} Weak and {2} Exposed.', fx: [['dmg', 20, 27], ['weak', 2, 3], ['exposed', 2, 3]] },
 ];

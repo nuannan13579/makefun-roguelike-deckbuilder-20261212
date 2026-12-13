@@ -358,3 +358,14 @@ h3 { color: #f6e8c8; }
   .player-art { width: 150px; }
   h1 { font-size: 42px; }
 }
+
+.incoming { display: inline-block; margin-top: 7px; font-size: 16px; font-weight: bold;
+  padding: 4px 14px; border-radius: 999px; border: 2px solid; background: rgba(10,14,22,0.88); }
+.incoming.danger { color: #ffb0a0; border-color: #e0574a; }
+.incoming.safe { color: #9fe8b8; border-color: #57c98a; }
+.hand-slot { animation: dealIn 0.35s ease backwards; }
+.hand-slot:nth-child(2) { animation-delay: 0.05s; }
+.hand-slot:nth-child(3) { animation-delay: 0.1s; }
+.hand-slot:nth-child(4) { animation-delay: 0.15s; }
+.hand-slot:nth-child(5) { animation-delay: 0.2s; }
+@keyframes dealIn { from { opacity: 0; translate: 0 46px; } to { opacity: 1; translate: 0 0; } }

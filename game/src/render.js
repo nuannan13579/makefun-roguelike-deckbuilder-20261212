@@ -117,7 +117,7 @@ function titleScreen() {
       <p><b>Statuses:</b> <b>Ember</b> burns at the start of the enemy turn · <b>Weak</b> deals 25% less · <b>Exposed</b> takes 50% more · <b>Block</b> absorbs damage · <b>Thorns</b> reflects · <b>Regen</b> heals each turn.</p>
       <p><b>Build:</b> after each fight, draft 1 of 3 cards. Elites drop relics. Spend gold in shops, upgrade at rest sites, and drink potions when the math turns against you. <b>D</b> views your deck, <b>M</b> mutes.</p>
     </div>` : ''}
-    <p class="title-foot">A complete roguelike deckbuilder · 34 cards · 14 enemies · 12 relics · one tower</p>
+    <p class="title-foot">A complete roguelike deckbuilder · 38 cards · 14 enemies · 13 relics · one tower</p>
   </section>`;
 }
 
@@ -190,6 +190,8 @@ function battleScreen(run) {
         <div class="player-art">${playerArt()}</div>
         <div class="enemy-name">The Keeper's Apprentice</div>
         ${hpBar(run.hp, run.maxHp, 'player-hp')}
+        ${(() => { const incoming = livingEnemies(run).reduce((sum, e) => { const hit = intentDamage(e); return sum + (hit ? hit.dmg * hit.hits : 0); }, 0);
+          return incoming > 0 ? `<div class="incoming ${incoming > c.block ? 'danger' : 'safe'}" title="Total enemy attack intent this turn vs your Block">⚔ Incoming ${incoming} · Block ${c.block}</div>` : ''; })()}
         ${statusChips({ block: c.block, str: c.str, dex: c.dex, thorns: c.thorns, regen: c.regen, weak: c.weak, exposed: c.exposed }, true)}
         ${potionBar(run, true)}
       </div>

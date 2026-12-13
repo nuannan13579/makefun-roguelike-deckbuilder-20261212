@@ -118,6 +118,7 @@ export const RELIC_DEFS = [
   { id: 'feather-cloak', name: 'Feather Cloak', glyph: '≋', desc: 'Start each combat with 1 Dexterity.' },
   { id: 'phoenix-feather', name: 'Phoenix Feather', glyph: '✿', desc: 'The first time you would die, survive with 20 HP instead.' },
   { id: 'bottomless-flask', name: 'Bottomless Flask', glyph: '⚗', desc: 'Potions are twice as strong.' },
+  { id: 'mothwing-cloak', name: 'Mothwing Cloak', glyph: '≋', desc: 'At the start of each combat, apply 1 Weak to ALL enemies.' },
   { id: 'cartographers-compass', name: "Cartographer's Compass", glyph: '◎', desc: 'Rest sites also grant 40 gold. Events are kinder.' },
 ];
 export const RELIC_BY_ID = Object.fromEntries(RELIC_DEFS.map((r) => [r.id, r]));

@@ -27,11 +27,11 @@ the drafts and the dangers differ each time.
   (stack it, then cash in with Executioner), Weak cuts damage by 25%,
   Exposed adds 50%, Block absorbs, Thorns reflects, Regen mends. Powers like
   Cinder Form and Lantern Heart bend the whole fight around them.
-- **Build a deck** — 34 cards across common / uncommon / rare, every one with
+- **Build a deck** — 38 cards across common / uncommon / rare, every one with
   an upgraded form. Draft 1 of 3 after each fight (or skip to stay lean),
   buy and remove cards in the Ash Merchant's shop, smith upgrades at rest
   sites, and gamble at six story events.
-- **Relics and potions** — 12 relics from elites and events (Ember Charm,
+- **Relics and potions** — 13 relics from elites and events (Ember Charm,
   Phoenix Feather, Merchant Seal…) and 4 potion types in three belt slots.
 - **Enemies with plans** — 10 species, 3 elites and a two-phase boss, each
   with weighted move patterns: buffers to kill first, multi-hitters that
